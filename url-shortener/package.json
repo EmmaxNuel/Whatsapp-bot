@@ -1,0 +1,14 @@
+{
+  "name": "url-shortener",
+  "version": "1.0.0",
+  "description": "A lightweight URL shortening service with FastAPI backend and React frontend. Built with layered architecture — routes, services, models, and database layers are cleanly separated for maintainability and scalability.",
+  "main": "backend/main.py",
+  "scripts": {
+    "start-backend": "cd backend && uvicorn main:app --host 0.0.0.0 --port 8000",
+    "start-frontend": "cd frontend && npm start",
+    "install-all": "pip install -r backend/requirements.txt && cd frontend && npm install"
+  },
+  "keywords": ["fastapi", "react", "url-shortener", "layered", "api"],
+  "license": "MIT",
+  "dependencies": {}
+}
